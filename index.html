@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rush (ZhuBa) · AI 时代的交互与 Web 工程师</title>
-  <meta name="description" content="Rush (ZhuBa / zhuba-Ahhh) 的个人主页：聚焦 AI 时代的 Web 3D 图形、多模态内容管线、互动应用性能优化与本地优先工程工具。">
-  <meta name="theme-color" content="#faf9f5">
+  <title>Rush (zhuba-Ahhh)</title>
+  <meta name="description" content="Rush (zhuba-Ahhh) — 做 Web 3D、AI 工具与交互前端。">
+  <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://zhuba-ahhh.github.io/">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zhuba-ahhh.github.io/">
-  <meta property="og:title" content="Rush (ZhuBa) · AI 时代的交互与 Web 工程师">
-  <meta property="og:description" content="Web 3D 图形、AI 辅助多模态创作管线、互动前端性能与本地优先工程实践。">
+  <meta property="og:title" content="Rush (zhuba-Ahhh)">
+  <meta property="og:description" content="做 Web 3D、AI 工具与交互前端。">
   <meta property="og:image" content="https://avatars.githubusercontent.com/u/84793349?v=4">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Rush (ZhuBa) · AI-Era Web & Interactive Engineer">
-  <meta name="twitter:description" content="Building interactive 3D web experiences, AI-assisted media pipelines, and calm local-first software.">
+  <meta name="twitter:title" content="Rush (zhuba-Ahhh)">
+  <meta name="twitter:description" content="Building Web 3D, AI tools, and interactive web software.">
 
   <script>
     (function () {
@@ -39,723 +39,222 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Rush (ZhuBa) Home">
-        <span class="brand-mark" aria-hidden="true">Z</span>
-        <span class="brand-text">
-          <span class="brand-name">Rush</span>
-          <span class="brand-handle">zhuba-Ahhh</span>
-        </span>
-      </a>
+      <a class="brand" href="#top">Rush</a>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#craft" data-i18n="nav.craft">方向</a>
-        <a href="#works" data-i18n="nav.works">作品</a>
-        <a href="#principles" data-i18n="nav.principles">原则</a>
-        <a href="#contact" data-i18n="nav.contact">联系</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#works" data-i18n="nav.works">作品</a>
+          <a href="#contact" data-i18n="nav.contact">联系</a>
+        </nav>
 
-      <div class="header-actions">
-        <button type="button" class="pill-btn lang-btn" id="lang-toggle" aria-label="Switch to English">
-          <span class="lang-label">EN</span>
-        </button>
-        <button type="button" class="pill-btn theme-btn" id="theme-toggle" aria-label="切换浅色或深色主题" aria-pressed="false">
-          <svg class="icon-sun" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="10" cy="10" r="3.4"/>
-            <path d="M10 2.6v1.7M10 15.7v1.7M2.6 10h1.7M15.7 10h1.7M4.8 4.8l1.2 1.2M14 14l1.2 1.2M15.2 4.8L14 6M6 14l-1.2 1.2"/>
-          </svg>
-          <svg class="icon-moon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M16 12.5A6.6 6.6 0 0 1 7.5 4a6.6 6.6 0 1 0 8.5 8.5Z"/>
-          </svg>
-        </button>
+        <div class="header-controls">
+          <button type="button" class="ctrl-btn" id="lang-toggle" aria-label="Switch to English">
+            <span class="lang-label">EN</span>
+          </button>
+          <button type="button" class="ctrl-btn" id="theme-toggle" aria-label="切换浅色或深色模式" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="3.4"/>
+              <path d="M10 2.6v1.6M10 15.8v1.6M2.6 10h1.6M15.8 10h1.6M4.8 4.8l1.2 1.2M14 14l1.2 1.2M15.2 4.8L14 6M6 14l-1.2 1.2"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 12.5A6.6 6.6 0 0 1 7.5 4a6.6 6.6 0 1 0 8.5 8.5Z"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section id="top" class="hero">
-      <div class="hero-aura" aria-hidden="true"></div>
+    <section id="top" class="intro">
       <div class="container">
-        <div class="hero-header">
-          <div class="eyebrow-pill">
-            <img
-              class="eyebrow-avatar"
-              src="https://avatars.githubusercontent.com/u/84793349?v=4"
-              alt="Rush (ZhuBa)"
-              width="24"
-              height="24"
-              loading="eager"
-              decoding="async"
-            >
-            <span class="eyebrow-text" data-i18n="hero.eyebrow">Rush · ZhuBa · 深圳 · AI 时代交互与 Web 工程师</span>
-          </div>
-
-          <h1 class="hero-title">
-            <span data-i18n="hero.titleLine1">以克制的工程精度，</span>
-            <span class="hero-title-emphasis" data-i18n="hero.titleLine2">把 AI 想法做成可验证的作品。</span>
-          </h1>
-
-          <p class="hero-subtitle" data-i18n="hero.subtitle">
-            从 Vue / React 应用与技术博客出发，如今专注在浏览器 3D 图形、AI 辅助多模态创作管线、互动前端性能打磨，以及离线即用的本地工具。
-          </p>
-
-          <div class="hero-actions">
-            <a class="cta-btn cta-primary" href="#works">
-              <span data-i18n="hero.ctaWorks">浏览精选作品</span>
-              <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3.5 8h9M8.5 4l4 4-4 4"/>
-              </svg>
-            </a>
-            <a class="cta-btn cta-secondary" href="https://github.com/zhuba-Ahhh" target="_blank" rel="noopener noreferrer">
-              <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true">
-                <path d="M8 1.3a6.7 6.7 0 0 0-2.12 13.06c.34.06.46-.14.46-.32v-1.2c-1.86.4-2.26-.88-2.26-.88-.3-.77-.74-.98-.74-.98-.6-.42.05-.41.05-.41.67.05 1.03.69 1.03.69.6 1.02 1.56.73 1.95.56.06-.43.23-.73.42-.9-1.49-.17-3.05-.75-3.05-3.32 0-.73.26-1.33.69-1.8-.07-.17-.3-.85.07-1.78 0 0 .56-.18 1.84.69a6.4 6.4 0 0 1 3.36 0c1.28-.87 1.84-.69 1.84-.69.37.93.14 1.61.07 1.78.43.47.69 1.07.69 1.8 0 2.58-1.57 3.15-3.06 3.32.24.21.45.62.45 1.25v1.85c0 .18.12.39.46.32A6.7 6.7 0 0 0 8 1.3Z"/>
-              </svg>
-              <span>GitHub</span>
-            </a>
-            <a class="cta-btn cta-text" href="https://www.zhuba.cloud/" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="hero.ctaBlog">阅读博客</span>
-              <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 11L11 5M6.5 5H11v4.5"/>
-              </svg>
-            </a>
+        <div class="identity-row">
+          <img
+            class="avatar"
+            src="https://avatars.githubusercontent.com/u/84793349?v=4"
+            alt="Rush"
+            width="48"
+            height="48"
+            loading="eager"
+            decoding="async"
+          >
+          <div class="identity-meta">
+            <span class="identity-name">Rush</span>
+            <span class="identity-sub">zhuba-Ahhh · <span data-i18n="intro.location">深圳</span></span>
           </div>
         </div>
 
-        <!-- Apple x Claude Interactive Studio Overview Bar -->
-        <div class="studio-deck" aria-label="Interactive engineering studio overview">
-          <div class="studio-deck-top">
-            <div class="studio-identity">
-              <img
-                class="studio-avatar"
-                src="https://avatars.githubusercontent.com/u/84793349?v=4"
-                alt="Rush (ZhuBa) profile portrait"
-                width="52"
-                height="52"
-                loading="eager"
-                decoding="async"
-              >
-              <div>
-                <div class="studio-name-row">
-                  <span class="studio-name">Rush</span>
-                  <span class="studio-alias">ZhuBa · XTU 2024</span>
-                </div>
-                <p class="studio-meta" data-i18n="studio.location">深圳 / 湖南衡阳 · 写作于 zhuba.cloud 与语雀</p>
-              </div>
-            </div>
+        <h1 class="intro-statement" data-i18n="intro.statement">做 Web 3D、AI 工具与交互前端。</h1>
 
-            <div class="studio-tabs" role="tablist" aria-label="Focus preview">
-              <button type="button" class="studio-tab is-active" role="tab" aria-selected="true" data-mode="graphics" data-i18n="studio.tabGraphics">3D 图形</button>
-              <button type="button" class="studio-tab" role="tab" aria-selected="false" data-mode="pipeline" data-i18n="studio.tabPipeline">AI 管线</button>
-              <button type="button" class="studio-tab" role="tab" aria-selected="false" data-mode="perf" data-i18n="studio.tabPerf">互动性能</button>
-              <button type="button" class="studio-tab" role="tab" aria-selected="false" data-mode="local" data-i18n="studio.tabLocal">本地工具</button>
-            </div>
-          </div>
-
-          <div class="studio-deck-body">
-            <div class="studio-readout" id="studio-readout" aria-live="polite">
-              <span class="studio-badge" id="studio-badge">Three.js · WebGL 2</span>
-              <p class="studio-summary" id="studio-summary">
-                以毫米级外廓与按需渲染构建三维模型体验，打包为单文件离线 HTML，在桌面与手机触屏上同样顺滑。
-              </p>
-              <div class="studio-proof">
-                <span class="proof-dot" aria-hidden="true"></span>
-                <span id="studio-proof">代表作：threejs-iphone-18（22 项设备 · 0.001 mm 几何自检）</span>
-              </div>
-            </div>
-
-            <dl class="studio-metrics">
-              <div class="metric-cell">
-                <dt data-i18n="studio.m1">公开仓库</dt>
-                <dd>60+</dd>
-              </div>
-              <div class="metric-cell">
-                <dt data-i18n="studio.m2">3D 建模机型</dt>
-                <dd>22</dd>
-              </div>
-              <div class="metric-cell">
-                <dt data-i18n="studio.m3">对齐配音片段</dt>
-                <dd>650</dd>
-              </div>
-              <div class="metric-cell">
-                <dt data-i18n="studio.m4">社区 Stars</dt>
-                <dd>44★</dd>
-              </div>
-            </dl>
-          </div>
+        <div class="intro-links">
+          <a href="https://github.com/zhuba-Ahhh" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.zhuba.cloud/" target="_blank" rel="noopener noreferrer" data-i18n="intro.blog">博客 ↗</a>
+          <a href="mailto:yanwenjunxtu@gmail.com">Email ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- 01 / AI-Era Craft -->
-    <section id="craft" class="section section-craft">
+    <section id="works" class="section">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <span class="section-eyebrow" data-i18n="craft.eyebrow">01 · AI 时代的方向</span>
-          <h2 class="section-title" data-i18n="craft.title">模型放大速度，细节决定质感。</h2>
-          <p class="section-desc" data-i18n="craft.desc">
-            生成式能力让原型触手可及，但真正让人愿意打开并反复使用的作品，依然来自准确的交互手感、克制的界面与可复现的验证闭环。
-          </p>
-        </div>
+        <div class="section-bar">
+          <h2 class="section-title" data-i18n="works.title">作品</h2>
 
-        <div class="craft-grid">
-          <article class="craft-card" data-reveal>
-            <div class="craft-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3L4 7.5v9L12 21l8-4.5v-9L12 3Z"/>
-                <path d="M4 7.5L12 12l8-4.5M12 12v9"/>
-              </svg>
-            </div>
-            <span class="craft-num">01</span>
-            <h3 data-i18n="craft.c1.title">Web 3D 与交互图形</h3>
-            <p data-i18n="craft.c1.body">
-              用 Three.js、WebGL 2 与 Canvas 2D 构建按需渲染的三维展示，追求毫米级比例对齐、单文件离线可运行以及高帧率触控手感。
-            </p>
-          </article>
-
-          <article class="craft-card" data-reveal>
-            <div class="craft-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 12h3l2.2-5 3.6 10 2.2-5H20"/>
-                <circle cx="4" cy="12" r="1.2" fill="currentColor" stroke="none"/>
-                <circle cx="20" cy="12" r="1.2" fill="currentColor" stroke="none"/>
-              </svg>
-            </div>
-            <span class="craft-num">02</span>
-            <h3 data-i18n="craft.c2.title">AI 辅助多模态素材管线</h3>
-            <p data-i18n="craft.c2.body">
-              把生成式能力沉淀为稳定管线：从提示词配方、透明动画、PNG 动作图集到词级字幕对齐音频，让素材真正服务于终端体验。
-            </p>
-          </article>
-
-          <article class="craft-card" data-reveal>
-            <div class="craft-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3.5" y="4.5" width="17" height="15" rx="3"/>
-                <path d="M7.5 14.5L10.5 11l2.8 2.4 3.2-4.2"/>
-              </svg>
-            </div>
-            <span class="craft-num">03</span>
-            <h3 data-i18n="craft.c3.title">互动前端与性能工程</h3>
-            <p data-i18n="craft.c3.body">
-              关注首屏出画、按需分包、画布内存与响应式安全区，让互动伴侣、双语训练室和可视化工具在桌面与移动端都轻快稳定。
-            </p>
-          </article>
-
-          <article class="craft-card" data-reveal>
-            <div class="craft-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3.5" y="4.5" width="17" height="15" rx="3"/>
-                <path d="M8 10l2.5 2L8 14M12.5 14H16"/>
-              </svg>
-            </div>
-            <span class="craft-num">04</span>
-            <h3 data-i18n="craft.c4.title">Agent 协同与本地优先工具</h3>
-            <p data-i18n="craft.c4.body">
-              深度借助编程代理推进跨栈原型与原生桌面软件，坚持清晰边界、零冗余依赖与真实浏览器实测核验的交付节奏。
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 / Selected Works (Apple Bento Grid) -->
-    <section id="works" class="section section-works">
-      <div class="container">
-        <div class="works-header" data-reveal>
-          <div class="section-head">
-            <span class="section-eyebrow" data-i18n="works.eyebrow">02 · 精选作品</span>
-            <h2 class="section-title" data-i18n="works.title">公开项目与实验陈列。</h2>
-            <p class="section-desc" data-i18n="works.desc">
-              每一张卡片均对应真实的公开 GitHub 仓库或在线预览，可按方向筛选浏览。
-            </p>
-          </div>
-
-          <div class="segmented-control" role="group" aria-label="Filter projects">
+          <div class="segmented" role="group" aria-label="Filter projects">
             <button type="button" class="seg-btn is-active" data-filter="all" aria-pressed="true" data-i18n="works.filterAll">全部</button>
-            <button type="button" class="seg-btn" data-filter="graphics" aria-pressed="false" data-i18n="works.filterGraphics">3D 与图形</button>
-            <button type="button" class="seg-btn" data-filter="ai" aria-pressed="false" data-i18n="works.filterAi">AI 与互动</button>
-            <button type="button" class="seg-btn" data-filter="tools" aria-pressed="false" data-i18n="works.filterTools">工具与全栈</button>
+            <button type="button" class="seg-btn" data-filter="3d" aria-pressed="false">3D</button>
+            <button type="button" class="seg-btn" data-filter="ai" aria-pressed="false">AI</button>
+            <button type="button" class="seg-btn" data-filter="tools" aria-pressed="false" data-i18n="works.filterTools">工具</button>
           </div>
         </div>
 
-        <div class="bento-works" id="works-grid">
-          <!-- Tile 1: Flagship Obsidian Spotlight (span 12) -->
-          <article class="bento-tile tile-flagship sheen-card" data-category="graphics" data-reveal>
-            <div class="flagship-copy">
-              <div class="tile-meta">
-                <span class="tile-pill tile-pill-warm" data-i18n="works.featured">旗舰精选</span>
-                <span>2026</span>
-                <span>Three.js · WebGL 2</span>
-              </div>
-              <h3>threejs-iphone-18</h3>
-              <p class="tile-tagline" data-i18n="works.p1.subtitle">Apple 全系产品外观 3D 模型与同尺度对照</p>
-              <p class="tile-desc" data-i18n="works.p1.desc">
-                基于 Three.js 构建的非官方三维硬件模型库，覆盖 iPhone、iPad、Mac、Apple Watch 与 AirPods 共 22 项设备。支持自由旋转缩放、实时换色、正交视角与细节特写、单文件离线打开，并内置 0.001 mm 几何包围盒自动化自检。
-              </p>
-
-              <div class="finish-picker" role="group" aria-label="Interactive finish preview">
-                <span class="finish-label" id="finish-label" data-i18n="works.p1.finishLabel">当前预览配色：勃艮第酒红 × 冰川蓝</span>
-                <div class="swatch-group">
-                  <button type="button" class="swatch-btn is-active" data-finish="burgundy" aria-label="勃艮第酒红" aria-pressed="true" style="--sw:#672736"></button>
-                  <button type="button" class="swatch-btn" data-finish="glacier" aria-label="冰川蓝" aria-pressed="false" style="--sw:#a8bfd4"></button>
-                  <button type="button" class="swatch-btn" data-finish="silver" aria-label="银色" aria-pressed="false" style="--sw:#dbdee3"></button>
-                  <button type="button" class="swatch-btn" data-finish="obsidian" aria-label="深空黑" aria-pressed="false" style="--sw:#2a2c31"></button>
-                </div>
-              </div>
-
-              <div class="tile-links">
-                <a class="tile-btn tile-btn-light" href="https://zhuba-ahhh.github.io/threejs-iphone-18/" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.p1.liveDemo">打开 3D 预览</span>
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                </a>
-                <a class="tile-btn tile-btn-dark-ghost" href="https://github.com/zhuba-Ahhh/threejs-iphone-18" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.sourceCode">源码仓库</span>
-                </a>
-              </div>
+        <ul class="index-list" id="works-list">
+          <li class="index-row" data-category="3d">
+            <div class="row-title-col">
+              <span class="row-name">threejs-iphone-18</span>
+              <span class="row-year">2026</span>
             </div>
-
-            <div class="flagship-stage" id="flagship-stage" data-finish="burgundy" aria-hidden="true">
-              <div class="stage-topbar">
-                <span>SCALE 1:1 · MILLIMETER CHECK</span>
-                <span>TOLERANCE 0.001 mm</span>
-              </div>
-              <div class="hardware-showcase">
-                <div class="hw-device hw-pro">
-                  <div class="hw-island">
-                    <span class="hw-lens"></span>
-                    <span class="hw-lens"></span>
-                    <span class="hw-lens"></span>
-                  </div>
-                  <div class="hw-spec">
-                    <strong>Pro</strong>
-                    <span>150 × 71.9 mm</span>
-                  </div>
-                </div>
-                <div class="hw-device hw-promax">
-                  <div class="hw-island">
-                    <span class="hw-lens"></span>
-                    <span class="hw-lens"></span>
-                    <span class="hw-lens"></span>
-                  </div>
-                  <div class="hw-spec">
-                    <strong>Pro Max</strong>
-                    <span>163.4 × 78 mm</span>
-                  </div>
-                </div>
-              </div>
-              <div class="stage-footer">
-                <span>iPhone · iPad · Mac · Watch · AirPods</span>
-                <span>Single Offline HTML</span>
-              </div>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p1">Apple 全系 22 款设备外观 3D 模型，支持换色、同尺度对照与单文件离线预览。</p>
+              <span class="row-meta">Three.js · WebGL 2</span>
             </div>
-          </article>
-
-          <!-- Tile 2: LinguaDesk (span 7, Warm Linen) -->
-          <article class="bento-tile tile-span-7 tile-linen sheen-card" data-category="ai" data-reveal>
-            <div class="tile-visual visual-audio" aria-hidden="true">
-              <div class="audio-head">
-                <span class="mini-dot"></span>
-                <span>EN / JP STUDIO · 650 CDN CLIPS</span>
-                <span class="audio-speed">1.0×</span>
-              </div>
-              <div class="audio-sentence">
-                <span class="word">Precision</span>
-                <span class="word is-active">in</span>
-                <span class="word is-active">every</span>
-                <span class="word">phrase.</span>
-                <span class="word jp">毎日少しずつ</span>
-              </div>
-              <div class="wave-bars">
-                <span style="--h:34%"></span>
-                <span style="--h:68%"></span>
-                <span style="--h:52%"></span>
-                <span style="--h:92%" class="is-lit"></span>
-                <span style="--h:76%" class="is-lit"></span>
-                <span style="--h:100%" class="is-lit"></span>
-                <span style="--h:62%" class="is-lit"></span>
-                <span style="--h:44%"></span>
-                <span style="--h:78%"></span>
-                <span style="--h:54%"></span>
-                <span style="--h:38%"></span>
-                <span style="--h:64%"></span>
-                <span style="--h:48%"></span>
-                <span style="--h:30%"></span>
-              </div>
+            <div class="row-links">
+              <a href="https://zhuba-ahhh.github.io/threejs-iphone-18/" target="_blank" rel="noopener noreferrer" data-i18n="works.preview">预览 ↗</a>
+              <a href="https://github.com/zhuba-Ahhh/threejs-iphone-18" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
+          </li>
 
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catAi">AI 与互动</span>
-                <span>2026</span>
-                <span class="repo-slug">language_learning</span>
-              </div>
-              <h3>LinguaDesk</h3>
-              <p class="tile-tagline" data-i18n="works.p2.subtitle">英日双语交互式训练室</p>
-              <p class="tile-desc" data-i18n="works.p2.desc">
-                围绕今日、口语、阅读、复习与记录五个入口组织学习。内容制作阶段预生成 650 条配音与 61 段词级字幕时间轴，支持点词听读、同步高亮与 IndexedDB 个人录音备份，运行时零外部配音依赖。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>React 19</li>
-                  <li>TypeScript 5</li>
-                  <li>Vite 7</li>
-                  <li>IndexedDB</li>
-                </ul>
-                <a class="tile-link" href="https://github.com/zhuba-Ahhh/language_learning" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.sourceCode">源码仓库</span>
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                </a>
-              </div>
+          <li class="index-row" data-category="ai">
+            <div class="row-title-col">
+              <span class="row-name">dsh-pet</span>
+              <span class="row-year">2026</span>
             </div>
-          </article>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p2">透明动画桌面宠物与 AI 视频素材生成链，支持多开与自定义宠物包。</p>
+              <span class="row-meta">TypeScript · Electron</span>
+            </div>
+            <div class="row-links">
+              <a href="https://github.com/zhuba-Ahhh/dsh-pet" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </li>
 
-          <!-- Tile 3: dsh-pet (span 5, Soft Clay Wash) -->
-          <article class="bento-tile tile-span-5 tile-clay sheen-card" data-category="ai" data-reveal>
-            <div class="tile-visual visual-pipeline" aria-hidden="true">
-              <div class="pipe-node">
-                <span class="pipe-step">01</span>
-                <span>Prompt Recipe</span>
-              </div>
-              <span class="pipe-arrow">→</span>
-              <div class="pipe-node is-accent">
-                <span class="pipe-step">02</span>
-                <span>Alpha Pipeline</span>
-              </div>
-              <span class="pipe-arrow">→</span>
-              <div class="pipe-node">
-                <span class="pipe-step">03</span>
-                <span>Desktop Pet</span>
-              </div>
+          <li class="index-row" data-category="ai">
+            <div class="row-title-col">
+              <span class="row-name">LinguaDesk</span>
+              <span class="row-year">2026</span>
             </div>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p3">英日双语训练室，含 650 条对齐配音、同步字幕高亮与本地录音备份。</p>
+              <span class="row-meta">React 19 · TypeScript · IndexedDB</span>
+            </div>
+            <div class="row-links">
+              <a href="https://github.com/zhuba-Ahhh/language_learning" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </li>
 
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catAi">AI 与互动</span>
-                <span>2026</span>
-              </div>
-              <h3>dsh-pet</h3>
-              <p class="tile-tagline" data-i18n="works.p3.subtitle">透明动画桌面宠物与 AI DIY 素材链</p>
-              <p class="tile-desc" data-i18n="works.p3.desc">
-                串联提示词配方、AI 视频转透明动画管线与桌面宠物插件的三件套实践。支持百余个无缝动作、多开同屏、事件联动与自定义宠物包。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>TypeScript</li>
-                  <li>Electron</li>
-                  <li>AI Pipeline</li>
-                </ul>
-                <a class="tile-link" href="https://github.com/zhuba-Ahhh/dsh-pet" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.sourceCode">源码仓库</span>
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                </a>
-              </div>
+          <li class="index-row" data-category="tools">
+            <div class="row-title-col">
+              <span class="row-name">WinMaccy</span>
+              <span class="row-year">2026</span>
             </div>
-          </article>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p4">Windows 原生剪贴板历史管理器，零依赖、纯离线、单文件运行。</p>
+              <span class="row-meta">C# · WPF · .NET 8</span>
+            </div>
+            <div class="row-links">
+              <a href="https://github.com/zhuba-Ahhh/WinMaccy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </li>
 
-          <!-- Tile 4: WinMaccy (span 5, Pure Surface) -->
-          <article class="bento-tile tile-span-5 tile-surface sheen-card" data-category="tools" data-reveal>
-            <div class="tile-visual visual-maccy" aria-hidden="true">
-              <div class="maccy-search">
-                <span class="maccy-prompt">⌘</span>
-                <span>Search clipboard history…</span>
-                <kbd>Ctrl+Shift+C</kbd>
-              </div>
-              <div class="maccy-row is-selected">
-                <span>1</span>
-                <strong>Pinned · Pure Local &amp; Offline</strong>
-                <em>↵</em>
-              </div>
-              <div class="maccy-row">
-                <span>2</span>
-                <span>C# / WPF / .NET 8 Single EXE</span>
-                <em>Alt+P</em>
-              </div>
+          <li class="index-row" data-category="tools">
+            <div class="row-title-col">
+              <span class="row-name">df-api &amp; df-web</span>
+              <span class="row-year">2025–2026</span>
             </div>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p5">三角洲行动材料图鉴前端与开放 API，社区累计 44 Stars。</p>
+              <span class="row-meta">NestJS · React · TypeScript</span>
+            </div>
+            <div class="row-links">
+              <a href="https://df-web-delta.vercel.app/" target="_blank" rel="noopener noreferrer" data-i18n="works.site">站点 ↗</a>
+              <a href="https://df-api.vercel.app" target="_blank" rel="noopener noreferrer">API ↗</a>
+              <a href="https://github.com/zhuba-Ahhh/df-api" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </li>
 
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catTools">工具与全栈</span>
-                <span>2026</span>
-              </div>
-              <h3>WinMaccy</h3>
-              <p class="tile-tagline" data-i18n="works.p4.subtitle">Windows 原生轻量剪贴板历史管理器</p>
-              <p class="tile-desc" data-i18n="works.p4.desc">
-                基于 C# / WPF / .NET 8 实现的 Maccy 风格效率工具。零第三方依赖、纯本地离线不联网、单文件自包含即开即用。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>C#</li>
-                  <li>WPF</li>
-                  <li>.NET 8</li>
-                </ul>
-                <a class="tile-link" href="https://github.com/zhuba-Ahhh/WinMaccy" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.sourceCode">源码仓库</span>
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                </a>
-              </div>
+          <li class="index-row" data-category="ai">
+            <div class="row-title-col">
+              <span class="row-name">窗边来客</span>
+              <span class="row-year">2026</span>
             </div>
-          </article>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p6">多角色互动伴侣与 PNG 动作图集按需加载方案。</p>
+              <span class="row-meta">JavaScript · Sprite Atlas</span>
+            </div>
+            <div class="row-links">
+              <a href="https://github.com/zhuba-Ahhh/pet" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+          </li>
 
-          <!-- Tile 5: df-api & df-web (span 7, Warm Linen) -->
-          <article class="bento-tile tile-span-7 tile-linen sheen-card" data-category="tools" data-reveal>
-            <div class="tile-visual visual-api" aria-hidden="true">
-              <div class="api-bar">
-                <span class="api-method">GET</span>
-                <span class="api-path">/doc/json · OpenAPI Schema</span>
-                <span class="api-status">200 OK</span>
-              </div>
-              <div class="api-grid">
-                <div class="api-stat">
-                  <span>COMMUNITY</span>
-                  <strong>★ 44 Stars</strong>
-                </div>
-                <div class="api-stat">
-                  <span>STACK</span>
-                  <strong>NestJS + React</strong>
-                </div>
-                <div class="api-stat">
-                  <span>HOSTING</span>
-                  <strong>Vercel Edge</strong>
-                </div>
-              </div>
+          <li class="index-row" data-category="3d tools">
+            <div class="row-title-col">
+              <span class="row-name">JsonTool &amp; gradient-editor</span>
+              <span class="row-year">2025</span>
             </div>
-
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catTools">工具与全栈</span>
-                <span>2025–2026</span>
-                <span class="tile-stars">★ 44</span>
-              </div>
-              <h3>df-api &amp; df-web</h3>
-              <p class="tile-tagline" data-i18n="works.p5.subtitle">三角洲行动材料图鉴全栈应用与开放 API</p>
-              <p class="tile-desc" data-i18n="works.p5.desc">
-                前后端分离的社区游戏图鉴项目：后端采用 NestJS 提供结构化 OpenAPI 接口，前端基于 React + Vite 构建清晰高效的材料检索体验，累计获得社区 40+ Stars。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>TypeScript</li>
-                  <li>NestJS</li>
-                  <li>React</li>
-                  <li>Vercel</li>
-                </ul>
-                <div class="tile-link-group">
-                  <a class="tile-link tile-link-accent" href="https://df-web-delta.vercel.app/" target="_blank" rel="noopener noreferrer">
-                    <span data-i18n="works.p5.liveDemo">在线访问</span>
-                    <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                  </a>
-                  <a class="tile-link" href="https://df-api.vercel.app" target="_blank" rel="noopener noreferrer">API</a>
-                  <a class="tile-link" href="https://github.com/zhuba-Ahhh/df-api" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </div>
-              </div>
+            <div class="row-desc-col">
+              <p class="row-desc" data-i18n="works.p7">在线 JSON 格式化工具与可视化 CSS 渐变编辑器。</p>
+              <span class="row-meta">TypeScript · Static Web</span>
             </div>
-          </article>
-
-          <!-- Tile 6: pet (span 6, Surface) -->
-          <article class="bento-tile tile-span-6 tile-surface sheen-card" data-category="ai" data-reveal>
-            <div class="tile-visual visual-sprites" aria-hidden="true">
-              <div class="sprite-frame"><span>01</span><em>Idle</em></div>
-              <div class="sprite-frame is-active"><span>02</span><em>Walk</em></div>
-              <div class="sprite-frame"><span>03</span><em>Wing</em></div>
-              <div class="sprite-frame"><span>04</span><em>Read</em></div>
+            <div class="row-links">
+              <a href="https://zhuba-ahhh.github.io/JsonTool/" target="_blank" rel="noopener noreferrer">JsonTool ↗</a>
+              <a href="https://zhuba-ahhh.github.io/gradient-editor/" target="_blank" rel="noopener noreferrer">Gradient ↗</a>
             </div>
-
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catAi">AI 与互动</span>
-                <span>2026</span>
-                <span class="repo-slug">pet</span>
-              </div>
-              <h3>窗边来客</h3>
-              <p class="tile-tagline" data-i18n="works.p6.subtitle">多角色互动伴侣与 PNG 动作图集管线</p>
-              <p class="tile-desc" data-i18n="works.p6.desc">
-                探索从角色参考图生成关键姿势、打包 PNG 动作图集并在端内按需加载的轻量互动方案，支持沉浸模式、多角色切换与随机挂机反馈。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>JavaScript</li>
-                  <li>Sprite Atlas</li>
-                  <li>Interactive UI</li>
-                </ul>
-                <a class="tile-link" href="https://github.com/zhuba-Ahhh/pet" target="_blank" rel="noopener noreferrer">
-                  <span data-i18n="works.sourceCode">源码仓库</span>
-                  <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11L11 5M6.5 5H11v4.5"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Tile 7: JsonTool & gradient-editor (span 6, Surface) -->
-          <article class="bento-tile tile-span-6 tile-surface sheen-card" data-category="graphics tools" data-reveal>
-            <div class="tile-visual visual-gradient" aria-hidden="true">
-              <div class="gradient-bar">
-                <span class="stop" style="left:12%"></span>
-                <span class="stop" style="left:54%"></span>
-                <span class="stop" style="left:88%"></span>
-              </div>
-              <div class="gradient-code">linear-gradient(120deg, #d97757, #e7c09b, #141413)</div>
-            </div>
-
-            <div class="tile-body">
-              <div class="tile-meta">
-                <span class="tile-pill" data-i18n="works.catUtilities">Web 小工具</span>
-                <span>2025</span>
-              </div>
-              <h3>JsonTool &amp; gradient-editor</h3>
-              <p class="tile-tagline" data-i18n="works.p7.subtitle">零安装在线开发与配色效率工具</p>
-              <p class="tile-desc" data-i18n="works.p7.desc">
-                面向日常前端开发的静态效率小工具：JsonTool 提供即时的 JSON 格式化与校验，gradient-editor 支持可视化拖拽色标并实时导出 CSS 渐变代码。
-              </p>
-              <div class="tile-footer">
-                <ul class="mini-tags">
-                  <li>TypeScript</li>
-                  <li>React</li>
-                  <li>Static Web</li>
-                </ul>
-                <div class="tile-link-group">
-                  <a class="tile-link tile-link-accent" href="https://zhuba-ahhh.github.io/JsonTool/" target="_blank" rel="noopener noreferrer">JsonTool ↗</a>
-                  <a class="tile-link" href="https://zhuba-ahhh.github.io/gradient-editor/" target="_blank" rel="noopener noreferrer">Gradient ↗</a>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- 03 / Principles & Stack (Claude Editorial Statement) -->
-    <section id="principles" class="section section-principles">
-      <div class="container">
-        <div class="editorial-grid">
-          <div class="editorial-statement" data-reveal>
-            <span class="section-eyebrow" data-i18n="principles.eyebrow">03 · 工程原则</span>
-            <blockquote class="serif-quote" data-i18n="principles.quote">
-              “速度可以由模型放大，但确定性、克制感与真实的交互体验，依然靠工程守住。”
-            </blockquote>
-            <p class="editorial-note" data-i18n="principles.note">
-              无论写一个三维渲染器、一条音频对齐脚本，还是一个单文件桌面小工具，我都更在意能否用最小的代码量交付清晰、可验证、能离线长期运行的结果。
-            </p>
-
-            <ol class="method-list">
-              <li>
-                <span class="method-num">01</span>
-                <div>
-                  <h3 data-i18n="principles.m1.title">先定边界与规格</h3>
-                  <p data-i18n="principles.m1.body">动手前明确交互路径、比例尺寸与成功标准，不为假设性的未来过度抽象。</p>
-                </div>
-              </li>
-              <li>
-                <span class="method-num">02</span>
-                <div>
-                  <h3 data-i18n="principles.m2.title">AI 协同最小化构建</h3>
-                  <p data-i18n="principles.m2.body">让 AI 承担高吞吐实现与素材管线，同时保持代码结构干净、可读、可回滚。</p>
-                </div>
-              </li>
-              <li>
-                <span class="method-num">03</span>
-                <div>
-                  <h3 data-i18n="principles.m3.title">实测回读再交付</h3>
-                  <p data-i18n="principles.m3.body">不把构建通过等同于验收完成——用自动化脚本和真实浏览器双端逐项确认。</p>
-                </div>
-              </li>
-            </ol>
-          </div>
-
-          <aside class="stack-ledger" data-reveal aria-label="Technical stack">
-            <div class="ledger-head">
-              <span class="ledger-kicker">STACK &amp; TOOLING</span>
-              <h3 data-i18n="stack.title">常用技术栈与工具链</h3>
-            </div>
-
-            <div class="ledger-group">
-              <h4 data-i18n="stack.g1">Web 与图形渲染</h4>
-              <div class="ledger-chips">
-                <span>TypeScript</span>
-                <span>React 19</span>
-                <span>Vue 3</span>
-                <span>Nuxt</span>
-                <span>Three.js</span>
-                <span>WebGL 2</span>
-                <span>Canvas 2D</span>
-                <span>Vite</span>
-              </div>
-            </div>
-
-            <div class="ledger-group">
-              <h4 data-i18n="stack.g2">服务端与原生桌面</h4>
-              <div class="ledger-chips">
-                <span>Node.js</span>
-                <span>NestJS</span>
-                <span>Electron</span>
-                <span>C# / WPF / .NET 8</span>
-                <span>IndexedDB</span>
-                <span>OpenAPI</span>
-              </div>
-            </div>
-
-            <div class="ledger-group">
-              <h4 data-i18n="stack.g3">AI 协同与质量核验</h4>
-              <div class="ledger-chips">
-                <span>Agent Workflows</span>
-                <span>Multimodal Pipelines</span>
-                <span>Audio Alignment</span>
-                <span>Visual Verification</span>
-                <span>Performance Profiling</span>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04 / Minimalist Contact -->
     <section id="contact" class="section section-contact">
       <div class="container">
-        <div class="contact-panel" data-reveal>
-          <div class="contact-intro">
-            <span class="section-eyebrow" data-i18n="contact.eyebrow">04 · 保持联系</span>
-            <h2 class="section-title" data-i18n="contact.title">欢迎交流想法与作品。</h2>
-            <p class="section-desc" data-i18n="contact.desc">
-              如果你对 Web 3D 交互、AI 多模态工具或轻量桌面应用感兴趣，欢迎通过 GitHub、博客或邮件聊聊。
-            </p>
-          </div>
+        <div class="section-bar">
+          <h2 class="section-title" data-i18n="contact.title">联系</h2>
+        </div>
 
-          <div class="contact-list">
-            <a class="contact-item" href="https://github.com/zhuba-Ahhh" target="_blank" rel="noopener noreferrer">
-              <span class="contact-k">GitHub</span>
-              <span class="contact-v">@zhuba-Ahhh ↗</span>
-            </a>
-            <a class="contact-item" href="https://www.zhuba.cloud/" target="_blank" rel="noopener noreferrer">
-              <span class="contact-k" data-i18n="contact.blog">个人博客</span>
-              <span class="contact-v">zhuba.cloud ↗</span>
-            </a>
-            <a class="contact-item" href="https://www.yuque.com/shanqinghuayuran-ijoer/vknakv" target="_blank" rel="noopener noreferrer">
-              <span class="contact-k" data-i18n="contact.yuque">语雀笔记</span>
-              <span class="contact-v">shanqinghuayuran ↗</span>
-            </a>
-            <div class="contact-item contact-item-copy">
-              <a class="contact-link-pair" href="mailto:yanwenjunxtu@gmail.com">
-                <span class="contact-k">Email</span>
-                <span class="contact-v">yanwenjunxtu@gmail.com</span>
-              </a>
+        <ul class="contact-list">
+          <li class="contact-row">
+            <span class="contact-label">GitHub</span>
+            <a class="contact-value contact-link" href="https://github.com/zhuba-Ahhh" target="_blank" rel="noopener noreferrer">@zhuba-Ahhh ↗</a>
+          </li>
+          <li class="contact-row">
+            <span class="contact-label" data-i18n="contact.blog">博客</span>
+            <a class="contact-value contact-link" href="https://www.zhuba.cloud/" target="_blank" rel="noopener noreferrer">zhuba.cloud ↗</a>
+          </li>
+          <li class="contact-row">
+            <span class="contact-label" data-i18n="contact.yuque">语雀</span>
+            <a class="contact-value contact-link" href="https://www.yuque.com/shanqinghuayuran-ijoer/vknakv" target="_blank" rel="noopener noreferrer">shanqinghuayuran ↗</a>
+          </li>
+          <li class="contact-row">
+            <span class="contact-label">Email</span>
+            <div class="contact-right">
+              <a class="contact-value contact-link" href="mailto:yanwenjunxtu@gmail.com">yanwenjunxtu@gmail.com</a>
               <button type="button" class="copy-btn" data-copy="yanwenjunxtu@gmail.com" data-i18n="contact.copy">复制</button>
             </div>
-            <div class="contact-item contact-item-copy">
-              <div class="contact-link-pair">
-                <span class="contact-k">QQ / TIM</span>
-                <span class="contact-v">3477826311</span>
-              </div>
+          </li>
+          <li class="contact-row">
+            <span class="contact-label">QQ / TIM</span>
+            <div class="contact-right">
+              <span class="contact-value">3477826311</span>
               <button type="button" class="copy-btn" data-copy="3477826311" data-i18n="contact.copy">复制</button>
             </div>
-          </div>
-        </div>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Rush (ZhuBa) · <span data-i18n="footer.note">极简静态构建，零外部运行时依赖</span></p>
-      <a href="#top" class="back-top" data-i18n="footer.top">回到顶部 ↑</a>
+      <span>© <span id="year">2026</span> Rush (zhuba-Ahhh)</span>
+      <a href="#top" data-i18n="footer.top">顶部 ↑</a>
     </div>
   </footer>
 

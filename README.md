@@ -1,20 +1,20 @@
 # zhuba-Ahhh.github.io
 
-Personal homepage for **Rush (ZhuBa)** — [https://zhuba-ahhh.github.io/](https://zhuba-ahhh.github.io/).
+Personal homepage for **Rush (zhuba-Ahhh)** — [https://zhuba-ahhh.github.io/](https://zhuba-ahhh.github.io/).
 
-## Design & Architecture
+## Overview
 
-- **Apple × Claude Aesthetic**: Combines warm alabaster/linen editorial surfaces (`#FAF9F5` / `#F3F1EA`), terracotta accents (`#D97757`), and expressive serif + SF Pro sans typography with Apple-style translucent frosted navigation, interactive product stages, and a 12-column Bento Grid showcase.
-- **Zero-Dependency Static Site**: Pure HTML, CSS, and vanilla JavaScript served directly from the repository root via GitHub Pages (`.nojekyll`) with zero build step and zero third-party runtime scripts.
-- **Interactive Craft**: Defaults to a warm light theme with persistent charcoal dark mode toggle, instant Chinese / English (`中 / EN`) language switch, interactive Hero studio mode tabs, interactive `threejs-iphone-18` hardware finish switcher, category-filtered Bento works, one-click contact copy with toast feedback, and restrained scroll-reveal choreography respecting `prefers-reduced-motion`.
+- **Pure Apple Minimalism**: Crisp white (`#FFFFFF`) and light gray (`#F5F5F7`) surfaces, `#1D1D1F` ink, restrained Apple blue (`#0071E3`) links, pure SF Pro / PingFang sans-serif typography, frosted sticky navigation, and pure black (`#000000`) dark mode.
+- **Minimalist Index Structure**: Concise one-line introduction, hairline-separated filterable works index (`All`, `3D`, `AI`, `Tools`), and understated contact list with one-click copy.
+- **Zero-Dependency Static Site**: Pure HTML, CSS, and vanilla JavaScript served directly from the repository root via GitHub Pages (`.nojekyll`), with bilingual `中 / EN` switching and persisted Light/Dark theme.
 
 ## Structure
 
-- `index.html` — Main homepage entry served by GitHub Pages at `/`
-- `styles.css` — Warm alabaster/charcoal tokens, serif/sans typography, frosted nav, Bento grid, and responsive layout
-- `app.js` — Theme toggle, bilingual (`zh`/`en`) switch, studio mode tabs, hardware finish preview, category filters, clipboard copy, pointer sheen, and scroll reveal
-- `favicon.svg` — Geometric monogram favicon
-- `src/index.html` — Legacy `/src/` path redirect to `/`
+- `index.html` — Main homepage served at `/`
+- `styles.css` — Apple minimal light/dark palette, typography, and responsive hairline layout
+- `app.js` — Theme toggle, bilingual (`zh`/`en`) switch, index category filter, and clipboard copy
+- `favicon.svg` — Minimal geometric favicon
+- `src/index.html` — Legacy `/src/` redirect to `/`
 
 ## Local Preview
 
